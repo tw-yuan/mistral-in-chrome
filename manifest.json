@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Mistral in Chrome",
+  "version": "0.1.0",
+  "description": "Mistral AI agent in your browser side panel: read pages, take screenshots, click, type, and manage tabs and tab groups.",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "tabGroups",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Open Mistral in Chrome"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

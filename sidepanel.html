@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>Mistral in Chrome</h1>
+    <button id="settingsBtn" title="Settings">⚙</button>
+  </header>
+
+  <section id="settings" class="hidden">
+    <label>API Key
+      <input id="apiKey" type="password" placeholder="Mistral API key" />
+    </label>
+    <label>Model
+      <select id="model">
+        <option value="mistral-large-latest">mistral-large-latest</option>
+        <option value="pixtral-large-latest">pixtral-large-latest (vision)</option>
+        <option value="mistral-small-latest">mistral-small-latest</option>
+      </select>
+    </label>
+    <label class="row">
+      <input id="autoApprove" type="checkbox" />
+      <span>Auto-approve actions</span>
+    </label>
+    <button id="saveSettings">Save</button>
+    <p class="hint">Screenshots need a Pixtral model. Auto-approve off = confirm each action first.</p>
+  </section>
+
+  <main id="chat"></main>
+
+  <div id="pendingActions"></div>
+
+  <footer>
+    <textarea id="input" rows="3" placeholder="Describe a task... (Enter to send, Shift+Enter for newline)"></textarea>
+    <button id="send">Send</button>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
